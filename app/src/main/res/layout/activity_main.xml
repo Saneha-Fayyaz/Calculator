@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="12dp">
+
+    <!-- Display -->
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/display_bg"
+        android:gravity="end|center_vertical"
+        android:text="0"
+        android:textColor="@color/text_primary"
+        android:textSize="40sp"
+        android:padding="16dp" />
+
+    <!-- Buttons -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:columnCount="4"
+        android:layout_marginTop="10dp">
+
+        <!-- Row 1 -->
+        <Button style="@style/btnClear" android:text="C"/>
+        <Button style="@style/btnOperator" android:text="/"/>
+        <Button style="@style/btnOperator" android:text="*"/>
+        <Button style="@style/btnOperator" android:text="-"/>
+
+        <!-- Row 2 -->
+        <Button style="@style/btn" android:text="7"/>
+        <Button style="@style/btn" android:text="8"/>
+        <Button style="@style/btn" android:text="9"/>
+        <Button style="@style/btnOperator" android:text="+"/>
+
+        <!-- Row 3 -->
+        <Button style="@style/btn" android:text="4"/>
+        <Button style="@style/btn" android:text="5"/>
+        <Button style="@style/btn" android:text="6"/>
+        <Button style="@style/btnEqual" android:text="="/>
+
+        <!-- Row 4 -->
+        <Button style="@style/btn" android:text="1"/>
+        <Button style="@style/btn" android:text="2"/>
+        <Button style="@style/btn" android:text="3"/>
+        <Button style="@style/btn" android:text="."/>
+
+        <!-- Row 5 -->
+        <Button
+            style="@style/btn"
+            android:layout_columnSpan="4"
+            android:text="0"/>
+    </GridLayout>
+</LinearLayout>

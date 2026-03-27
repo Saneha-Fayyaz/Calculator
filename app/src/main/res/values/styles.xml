@@ -1,0 +1,29 @@
+<resources>
+
+    <!-- Base button -->
+    <style name="btn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:background">@drawable/btn_bg</item>
+    </style>
+
+    <!-- Operator button -->
+    <style name="btnOperator" parent="btn">
+        <item name="android:backgroundTint">@color/btn_operator</item>
+    </style>
+
+    <!-- Equal button -->
+    <style name="btnEqual" parent="btn">
+        <item name="android:backgroundTint">@color/btn_equal</item>
+    </style>
+
+    <!-- Clear button -->
+    <style name="btnClear" parent="btn">
+        <item name="android:backgroundTint">@color/btn_clear</item>
+    </style>
+
+</resources>

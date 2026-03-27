@@ -1,0 +1,14 @@
+<resources>
+    <!-- Background -->
+    <color name="bg">#121212</color>
+    <color name="display_bg">#1E1E1E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+
+    <!-- Buttons -->
+    <color name="btn_number">#2E2E2E</color>
+    <color name="btn_operator">#FF9800</color>
+    <color name="btn_equal">#4CAF50</color>
+    <color name="btn_clear">#F44336</color>
+</resources>
